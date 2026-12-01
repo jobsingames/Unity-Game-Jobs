@@ -1,7 +1,7 @@
 <!-- prettier-ignore-start -->
 # Unity Game Jobs — 2026
 
-<sub><small>Last updated: Nov 29, 2026 at 20:27 UTC</small></sub>
+<sub><small>Last updated: Dec 1, 2026 at 01:53 UTC</small></sub>
 
 Daily Unity game jobs curated by Jobs in Games.
 Updated daily by [Jobs in Games](https://jobsingames.com?utm_source=github&utm_medium=repo&utm_campaign=github-unity-game-jobs).
@@ -12,6 +12,7 @@ Visit [Jobs in Games](https://jobsingames.com?utm_source=github&utm_medium=repo&
 
 | Company | Position | Location | Workplace | Type | Date |
 | ------- | -------- | -------- | --------- | ---- | ---- |
+| **[Zynga](https://jobsingames.com/jobs/zynga-senior-technical-artist-9cf1a125?utm_source=github&utm_medium=repo&utm_campaign=github-unity-game-jobs)** | **[Senior Technical Artist](https://jobsingames.com/jobs/zynga-senior-technical-artist-9cf1a125?utm_source=github&utm_medium=repo&utm_campaign=github-unity-game-jobs)** | Bengaluru, India | On Site | Full Time | Nov 30 |
 | **[Zynga](https://jobsingames.com/jobs/zynga-senior-ua-manager-naturalmotion-games-e36f9da4?utm_source=github&utm_medium=repo&utm_campaign=github-unity-game-jobs)** | **[Senior UA Manager - NaturalMotion Games](https://jobsingames.com/jobs/zynga-senior-ua-manager-naturalmotion-games-e36f9da4?utm_source=github&utm_medium=repo&utm_campaign=github-unity-game-jobs)** | London, UK | On Site | Full Time | Nov 27 |
 | **[PlayStation](https://jobsingames.com/jobs/playstation-playstation-6eab9c7b?utm_source=github&utm_medium=repo&utm_campaign=github-unity-game-jobs)** | **[PlayStation オンラインサービス ソーシャル機能サーバー開発ソフトウェアエンジニア](https://jobsingames.com/jobs/playstation-playstation-6eab9c7b?utm_source=github&utm_medium=repo&utm_campaign=github-unity-game-jobs)** | Japan, Tokyo | On Site | Full Time | Nov 27 |
 | **[Riot Games](https://jobsingames.com/jobs/riot-games-organized-play-market-specialist-apac-contract-cdddbcc3?utm_source=github&utm_medium=repo&utm_campaign=github-unity-game-jobs)** | **[Organized Play Market Specialist, APAC (Contract)](https://jobsingames.com/jobs/riot-games-organized-play-market-specialist-apac-contract-cdddbcc3?utm_source=github&utm_medium=repo&utm_campaign=github-unity-game-jobs)** | Singapore | On Site | Contract | Nov 26 |
@@ -61,7 +62,6 @@ Visit [Jobs in Games](https://jobsingames.com?utm_source=github&utm_medium=repo&
 | **[Riot Games](https://jobsingames.com/jobs/riot-games-brand-manager-iii-valorant-d33578e3?utm_source=github&utm_medium=repo&utm_campaign=github-unity-game-jobs)** | **[Brand Manager III - Valorant](https://jobsingames.com/jobs/riot-games-brand-manager-iii-valorant-d33578e3?utm_source=github&utm_medium=repo&utm_campaign=github-unity-game-jobs)** | Los Angeles, USA | On Site | Full Time | Nov 18 |
 | **[PlayStation](https://jobsingames.com/jobs/playstation-senior-platform-engineer-4d1673c1?utm_source=github&utm_medium=repo&utm_campaign=github-unity-game-jobs)** | **[Senior Platform Engineer](https://jobsingames.com/jobs/playstation-senior-platform-engineer-4d1673c1?utm_source=github&utm_medium=repo&utm_campaign=github-unity-game-jobs)** | United States, San Mateo, CA | On Site | Full Time | Nov 18 |
 | **[PlayStation](https://jobsingames.com/jobs/playstation-technical-program-manager-f2496a10?utm_source=github&utm_medium=repo&utm_campaign=github-unity-game-jobs)** | **[Technical Program Manager](https://jobsingames.com/jobs/playstation-technical-program-manager-f2496a10?utm_source=github&utm_medium=repo&utm_campaign=github-unity-game-jobs)** | United Kingdom, London | On Site | Full Time | Nov 18 |
-| **[Scopely](https://jobsingames.com/jobs/scopely-community-marketing-manager-pok-mon-go-b89aa89a?utm_source=github&utm_medium=repo&utm_campaign=github-unity-game-jobs)** | **[Community Marketing Manager - Pokémon GO!](https://jobsingames.com/jobs/scopely-community-marketing-manager-pok-mon-go-b89aa89a?utm_source=github&utm_medium=repo&utm_campaign=github-unity-game-jobs)** | IN - Bangalore, India | On Site | Full Time | Nov 18 |
 
 ---
 
@@ -70,7 +70,7 @@ _Note: Stats are based on the current generated GitHub snapshot._
 
 ## Archive
 
-- [2026-11-29 archive](archive/2026-11-29.md)
+- [2026-12-01 archive](archive/2026-12-01.md)
 
 ## About This Repository
 
